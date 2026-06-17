@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Una propuesta especial ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="card-container">
+        <div id="pantalla1" class="pantalla activa">
+            <h1>Hola Mi Mocosa... ❤️</h1>
+            <p>Tengo una pregunta importante que hacerte, pero primero, ayudame a planear algo especial.</p>
+            <button onclick="cambiarPantalla(1, 2)">Empezar ✨</button>
+        </div>
+
+        <div id="pantalla2" class="pantalla">
+            <h2>¿Qué día estás libre? 📅</h2>
+            <p>Selecciona la fecha que te quede mejor:</p>
+            <input type="date" id="fechaInput">
+            <button onclick="guardarFecha()">Siguiente ➡️</button>
+        </div>
+
+        <div id="pantalla3" class="pantalla">
+            <h2>¿Qué prefieres? 🗺️</h2>
+            <div class="opciones-verticales">
+                <button onclick="guardarPreferencia('tipo', 'Algo casero 🏡', 3, 4)">Algo casero 🏡</button>
+                <button onclick="guardarPreferencia('tipo', 'Algo fuera de casa 🚗', 3, 4)">Algo fuera de casa 🚗</button>
+            </div>
+        </div>
+
+        <div id="pantalla4" class="pantalla">
+            <h2>¿Cuál plan te gusta más? 🍿</h2>
+            <div class="opciones-verticales">
+                <button onclick="guardarPreferencia('plan', 'Ir a comer a algún lugar 🍔', 4, 5)">Ir a comer a algún lado</button>
+                <button onclick="guardarPreferencia('plan', 'Cita de cocinar juntos en casa 👩‍🍳👨‍🍳', 4, 5)">Cita de cocinar juntos</button>
+                <button onclick="guardarPreferencia('plan', 'Un picnic 🧺', 4, 5)">Hacer un picnic</button>
+                <button onclick="guardarPreferencia('plan', 'Día de pelis y chucherías 🎬', 4, 5)">Día de pelis + chucherías</button>
+            </div>
+        </div>
+
+        <div id="pantalla5" class="pantalla">
+            <h2>¡Listo! Todo calculado 💖</h2>
+            <p>Dale al botón de abajo para enviarme tus respuestas.</p>
+            <button class="btn-enviar" onclick="enviarPorWhatsApp()">Enviar respuestas 🚀</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

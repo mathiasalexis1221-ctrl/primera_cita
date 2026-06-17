@@ -1,0 +1,113 @@
+/* Configuración básica y fuentes */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #ffeef0 0%, #fff5f6 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Tarjeta contenedora (Mobile First) */
+.card-container {
+    background: white;
+    width: 100%;
+    max-width: 400px; /* Tamaño ideal de pantalla de celular */
+    border-radius: 24px;
+    padding: 30px 24px;
+    box-shadow: 0 10px 30px rgba(220, 53, 69, 0.1);
+    text-align: center;
+    border: 2px solid #ffccd2;
+}
+
+/* Control de pantallas (Ocultar/Mostrar) */
+.pantalla {
+    display: none;
+}
+
+.pantalla.activa {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    animation: aparecer 0.4s ease-in-out;
+}
+
+@keyframes aparecer {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Estilos de textos */
+h1, h2 {
+    color: #dc3545; /* Rojo predominante */
+    font-weight: 600;
+    font-size: 1.5rem;
+}
+
+p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+/* Botones hermosos y grandes para el pulgar */
+button {
+    background-color: #dc3545; /* Rojo */
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 14px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.2s;
+    width: 100%;
+}
+
+button:active {
+    transform: scale(0.98);
+    background-color: #bd2130;
+}
+
+/* Contenedor para opciones en lista */
+.opciones-verticales {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.opciones-verticales button {
+    background-color: #f8f9fa;
+    color: #333;
+    border: 2px solid #eee;
+}
+
+.opciones-verticales button:active {
+    background-color: #0056b3; /* Toque azul al presionar opciones */
+    color: white;
+    border-color: #0056b3;
+}
+
+/* Input de fecha */
+input[type="date"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #ffccd2;
+    border-radius: 12px;
+    font-size: 1rem;
+    color: #333;
+    outline: none;
+}
+
+.btn-enviar {
+    background-color: #25d366; /* Verde WhatsApp para el paso final */
+}
